@@ -1,0 +1,8 @@
+{
+    "java_backend_url": "http://localhost:8081/api/voice/command",
+    "default_user_id": 1,
+    "confidence_threshold": 0.7,
+    "request_timeout": 5,
+    "enable_local_feedback": false,
+    "enable_java_backend": true
+}

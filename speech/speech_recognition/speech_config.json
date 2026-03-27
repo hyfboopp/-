@@ -1,0 +1,20 @@
+{
+    "language": "zh-CN",
+    "sample_rate": 16000,
+    "chunk_size": 1024,
+    "command_mapping": {
+        "打开导航": "NAVIGATION_START",
+        "关闭导航": "NAVIGATION_STOP",
+        "调高音量": "VOLUME_UP",
+        "调低音量": "VOLUME_DOWN",
+        "播放音乐": "MUSIC_PLAY",
+        "暂停音乐": "MUSIC_PAUSE",
+        "下一首": "MUSIC_NEXT",
+        "打开空调": "AC_ON",
+        "关闭空调": "AC_OFF",
+        "温度调高": "AC_TEMP_UP",
+        "温度调低": "AC_TEMP_DOWN",
+        "确认": "COMMAND_CONFIRM",
+        "取消": "COMMAND_CANCEL"
+    }
+}
